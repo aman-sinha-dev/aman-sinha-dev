@@ -8,7 +8,7 @@ width="380px"
 src="https://github.com/user-attachments/assets/a0738c80-5ab4-4ef4-a240-e4cc8b059f20"
 />
 
-* 🖥️ Portfolio - [Link](https://aman-kumar-sinha.vercel.app/)
+* 🖥️ Portfolio - [amankumarsinha.com](amankumarsinha.com)
 * 🚀 LinkedIn - [@amankumarsinha](https://www.linkedin.com/in/amankumarsinha/)
 * 📧 Contact me on **[contactamankumarsinha@gmail.com](mailto:contactamankumarsinha@gmail.com)**
 
